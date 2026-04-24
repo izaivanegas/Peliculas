@@ -1,0 +1,26 @@
+import React from "react";
+import {get} from "../data/httpClient"
+import {useState, useEffect} from "react"
+import {useParams} from "react-router-dom"
+
+export default function MovieDetails() {
+  
+    //** El useParams es un hook que nos permite acceder a los parámetros de la URL. En este caso, el parámetro es el id de la película. */
+    const {movieId} = useParams();
+
+      const[movie, setMovie] = useState(null)
+
+    useEffect(()=>{
+        get("/movie/"+movieId).then((data)=>{
+            setMovie(data)
+        })
+    },[movieId]);
+
+
+    return (
+        <div>
+        <h1>Movie Details</h1>
+         {movie.title}
+        </div>
+    );
+    } 

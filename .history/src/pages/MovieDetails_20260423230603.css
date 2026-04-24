@@ -1,0 +1,16 @@
+.detailsContainer{
+    display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+}
+
+.movieImage{
+    border-radius: 10px;
+    width: 300px;
+}
+.titulo, .genero, .descripcion{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    max-width: 600px;
+    text-align: center;
+}

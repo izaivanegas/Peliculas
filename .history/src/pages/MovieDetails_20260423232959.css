@@ -1,0 +1,23 @@
+.detailsContainer{
+    display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+}
+.col{
+    max-width: 400px;
+    margin:15px;
+    height: auto;
+    width: 100%;
+}
+
+.movieImage{
+    border-radius: 10px;
+    width: 300px;
+}
+.titulo, .genero, .descripcion{
+    margin-top: 10px;
+    font-size: 1.2rem;
+    max-width: 600px;
+    text-align: center;
+    color: aliceblue;
+}

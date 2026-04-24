@@ -1,0 +1,28 @@
+.movieCard{
+    list-style: none;
+    font-size: 1.5rem;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.movieCard:hover{
+    opacity: 0.5;
+    transform: translateY(-30px);
+    transition: 0.5s;
+}
+.movieTitle{
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+
+.movieImage{
+    border-radius: 10px;
+}
+
+@media(max-width:560px){
+    .movieCard{
+        width: 90%;
+        height: auto;
+    }
+}
